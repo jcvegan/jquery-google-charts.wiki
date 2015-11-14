@@ -18,5 +18,11 @@ This are the options
 <tr><td>chartType</td><td>Set the chart you want to draw. The name is the same as the googe chart name. Like 'PieChart' or 'BarChart'</td></tr>
 <tr><td>chartOptions</td><td>Set the option for drawing the charts. See more info on Google Developer Guide</td></tr>
 <tr><td>dataOptions</td><td>Here you define the data you want to display. Here you don't have to specify the DataTable structure.</td></tr>
+<tr><td>loaderOptions</td><td>Set the configuration for loading google api</td></tr>
+<tr><td class="tab"></td>version<td>version to load from google loader</td></tr>
+<tr><td class="tab">packages</td><td>Array of packages to load</td></tr>
 </tbody>
+<style>
+.tab{ padding-left:.5em;}
+</style>
 <table>
